@@ -3,7 +3,7 @@ import { Button } from "./ui/button";
 
 const Hero = () => {
   return (
-    <section className="relative flex items-center min-h-[900px] justify-center bg-gray-800 text-white">
+    <section className="relative flex items-center min-h-screen justify-center bg-gray-800 text-white">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-10"
         style={{ backgroundImage: `url("/assets/hero-section.jpg")` }}
