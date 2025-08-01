@@ -1,13 +1,19 @@
+import Categories from "@/components/categories/Categories";
+import FeaturedGames from "@/components/featured-games/FeaturedGames";
+import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 
 export default function Home() {
   return (
-    <div className="bg-gray-700 min-h-screen">
+    <div className="bg-gray-900 min-h-screen">
       <Header />
       <main>
         <Hero />
+        <FeaturedGames />
+        <Categories />
       </main>
+      <Footer />
     </div>
   );
 }
