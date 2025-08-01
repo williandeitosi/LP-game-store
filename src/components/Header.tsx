@@ -12,7 +12,7 @@ const nav = {
 
 const Header = () => {
   return (
-    <header className="stick relative top-0 z-50 border-b border-gray-600 p-6  bg-gray-800  w-full">
+    <header className="sticky top-0 z-50 p-6 w-full border-b border-white/10 bg-gray-800/80 backdrop-blur-md">
       <div className="w-full 2xl:w-3/4  mx-auto flex justify-between items-center ">
         <div className="flex items-center gap-2">
           <GamepadIcon className="h-12 w-12  text-purple-700 " />
@@ -25,7 +25,7 @@ const Header = () => {
             {Object.entries(nav).map(([key, item]) => (
               <li
                 key={key}
-                className="font-semibold text-lg  hover:text-green-400 transition-colors duration-300"
+                className="font-semibold text-lg  hover:text-green-400 hover:scale-110 transition-transform duration-300"
               >
                 <Link href={item.href}>{item.label}</Link>
               </li>
