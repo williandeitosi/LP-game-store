@@ -1,7 +1,13 @@
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+
 export default function Home() {
   return (
-    <main>
-      <div>Hello world!</div>
-    </main>
+    <div className="bg-gray-700 min-h-screen">
+      <Header />
+      <main>
+        <Hero />
+      </main>
+    </div>
   );
 }
